@@ -1,0 +1,48 @@
+{
+  "status": "live-loop-verified",
+  "label": "jy26",
+  "owner": "0xc35cd4449579899dba8c37ac1082e4dddc50c2ba",
+  "reactive": "0x132B424CE855660dFf9F7cE9e73632147b337B4C",
+  "executor": "0xEbc4584F94DBD5056c405a78Df9bA567572a583D",
+  "reactiveBlock": 9928837,
+  "executorBlock": 12276086,
+  "bindBlock": 10014731,
+  "oldExpiry": "1828001124",
+  "newExpiry": "1859537124",
+  "paid": "160.000009",
+  "rule": "0xcccf74418fb78621bf89fb5505dfd63f0f06e9ae1b6a1854b4b9e8eda6f4cacd",
+  "cron": "0xe38cc6133f3a8e78d6d091c7fc1e6f530181e735d1476ffb4853802cb196fb1a",
+  "request": "0x9d3559588ee78816861128362ad6e9cd08e3da4d68276152bc03f9ae701c6d51",
+  "callback": "0x05aa37596e37be7e3c403f869cbf2375824b41ba2b224590db8b32dfec756c82",
+  "observationSeconds": 720,
+  "verifiedAt": "2026-12-05T13:22:18.802Z",
+  "remainingBudget": "89.999991",
+  "records": [
+    {
+      "kind": "Official ENS renewed automatically",
+      "chain": "sepolia",
+      "hash": "0x05aa37596e37be7e3c403f869cbf2375824b41ba2b224590db8b32dfec756c82",
+      "key": "0x05aa37596e37be7e3c403f869cbf2375824b41ba2b224590db8b32dfec756c82:612",
+      "before": "1828001124",
+      "after": "1859537124",
+      "paid": "160000009",
+      "outcome": 0
+    },
+    {
+      "kind": "Reactive callback requested",
+      "chain": "lasna",
+      "hash": "0x9d3559588ee78816861128362ad6e9cd08e3da4d68276152bc03f9ae701c6d51",
+      "key": "0x9d3559588ee78816861128362ad6e9cd08e3da4d68276152bc03f9ae701c6d51:2"
+    },
+    {
+      "kind": "Cron100 origin event",
+      "chain": "lasna",
+      "hash": "0xe38cc6133f3a8e78d6d091c7fc1e6f530181e735d1476ffb4853802cb196fb1a"
+    },
+    {
+      "kind": "Enable renewal rule",
+      "chain": "sepolia",
+      "hash": "0xcccf74418fb78621bf89fb5505dfd63f0f06e9ae1b6a1854b4b9e8eda6f4cacd"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "checkedAt": "2026-12-05T13:15:33.628Z",
+  "oldExecutor": "0x971aB41362c62Da1D0951DE7191aB273EF4606ef",
+  "oldReactive": "0x2eaBd5D8d343e50e0D898b3083A2bDe9B36BFC61",
+  "paused": true,
+  "cronSubscribed": false,
+  "enabled": false,
+  "remainingREACT": "0.0",
+  "remainingCallbackETH": "0.0",
+  "remainingBudgetMockUSDC": "0.0",
+  "totalSpent": "0",
+  "renewalCount": "0"
+}

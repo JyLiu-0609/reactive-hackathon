@@ -1,0 +1,15 @@
+{
+  "verifiedAt": "2026-12-05T13:11:22.001Z",
+  "callbackTransaction": "0x05aa37596e37be7e3c403f869cbf2375824b41ba2b224590db8b32dfec756c82",
+  "callbackBlock": 12276119,
+  "callbackTimestamp": 1796476164,
+  "callbackUTC": "2026-12-05T13:09:24.000Z",
+  "callbackSender": "0xF9F61C1D3325e2d4aBb55dd9e0Db84F7A0D914B0",
+  "callbackTarget": "0xAa14d9Cd0f788Ca23d11805986C1d8bd035D23b4",
+  "owner": "0xc35Cd4449579899dBa8C37aC1082E4DDdc50C2Ba",
+  "expiryBefore": "1828001124",
+  "expiryAfter": "1859537124",
+  "expiryBeforeUTC": "2027-12-05T10:05:24.000Z",
+  "expiryAfterUTC": "2028-12-04T10:05:24.000Z",
+  "extensionSeconds": "31536000"
+}

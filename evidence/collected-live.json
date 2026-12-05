@@ -1,0 +1,276 @@
+{
+  "project": "ENS Renewal Guardian",
+  "status": "collected-live-receipts-awaiting-independent-verifier",
+  "account": "0xc35cd4449579899dba8c37ac1082e4dddc50c2ba",
+  "label": "jy26",
+  "reactive": "0x132B424CE855660dFf9F7cE9e73632147b337B4C",
+  "executor": "0xEbc4584F94DBD5056c405a78Df9bA567572a583D",
+  "reactiveBlock": 9928837,
+  "executorBlock": 12276086,
+  "exportedAt": "2026-12-05T13:09:47.966Z",
+  "records": [
+    {
+      "kind": "Execution",
+      "chain": "sepolia",
+      "hash": "0x05aa37596e37be7e3c403f869cbf2375824b41ba2b224590db8b32dfec756c82",
+      "at": "2026-12-05T13:09:47.963Z",
+      "before": "1828001124",
+      "after": "1859537124",
+      "paid": "160000009",
+      "outcome": 0,
+      "key": "0x05aa37596e37be7e3c403f869cbf2375824b41ba2b224590db8b32dfec756c82:612",
+      "blockNumber": 12276119,
+      "version": "1"
+    },
+    {
+      "kind": "CallbackRequested",
+      "chain": "lasna",
+      "hash": "0x9d3559588ee78816861128362ad6e9cd08e3da4d68276152bc03f9ae701c6d51",
+      "at": "2026-12-05T13:09:21.615Z",
+      "version": "1",
+      "requestedAt": "1796476149",
+      "key": "0x9d3559588ee78816861128362ad6e9cd08e3da4d68276152bc03f9ae701c6d51:2",
+      "blockNumber": 10015101
+    },
+    {
+      "kind": "Enable renewal rule",
+      "chain": "sepolia",
+      "hash": "0xcccf74418fb78621bf89fb5505dfd63f0f06e9ae1b6a1854b4b9e8eda6f4cacd",
+      "at": "2026-12-05T13:05:02.931Z",
+      "blockNumber": 12276101,
+      "status": 1
+    },
+    {
+      "kind": "Deposit renewal budget",
+      "chain": "sepolia",
+      "hash": "0xcf9904f244e9d4c2b1d5722827cb0a9b8916fd54436afa82bdbe74ba403c32aa",
+      "at": "2026-12-05T13:03:14.103Z",
+      "blockNumber": 12276092,
+      "status": 1
+    },
+    {
+      "kind": "Approve exact MockUSDC amount",
+      "chain": "sepolia",
+      "hash": "0xb7d528f439fe756124119d0d7058bc948feb446b5bc1cd45642a4b6a16f84130",
+      "at": "2026-12-05T13:02:55.727Z",
+      "blockNumber": 12276090,
+      "status": 1
+    },
+    {
+      "kind": "Bind testnet contracts",
+      "chain": "lasna",
+      "hash": "0x7a71c5e9c5f0893e61a032bfd3ede61349f8706613b9a9de27de7c9cef29322c",
+      "at": "2026-12-05T13:02:29.128Z",
+      "blockNumber": 10014731,
+      "status": 1
+    },
+    {
+      "kind": "Deploy Sepolia renewal executor",
+      "chain": "sepolia",
+      "hash": "0x5ba31a3a72260e7e1de0d9485ea76b9757176af7938d015f7aa13b74e7c07688",
+      "at": "2026-12-05T13:01:59.150Z",
+      "blockNumber": 12276086,
+      "status": 1
+    },
+    {
+      "kind": "Deploy Lasna reactive contract",
+      "chain": "lasna",
+      "hash": "0xef4175dd1b30a03f71b1a52ffcccce19150444f0bc903eb872c6357cf1fc4a0d",
+      "at": "2026-12-04T11:07:41.729Z",
+      "blockNumber": 9928837,
+      "status": 1
+    },
+    {
+      "kind": "Recovery: withdraw unused callback ETH",
+      "chain": "sepolia",
+      "hash": "0x3776c6d7ea2eef15041710d7dd1805f0017a4927fbc67eff8802ac8623d112bc",
+      "at": "2026-12-04T11:02:50.973Z",
+      "blockNumber": 12269109,
+      "status": 1
+    },
+    {
+      "kind": "Recovery: withdraw unused MockUSDC",
+      "chain": "sepolia",
+      "hash": "0x7d26d89a4830969615175cad979cf2878b5eb2638bea7f6a023cc01d977b92f2",
+      "at": "2026-12-04T11:01:55.892Z",
+      "blockNumber": 12269104,
+      "status": 1
+    },
+    {
+      "kind": "Recovery: withdraw unused REACT",
+      "chain": "lasna",
+      "hash": "0xbc3c374d89e0b1a301002cb160d0fdfe729ffcd31d3d40c845df85bd6fe6c1de",
+      "at": "2026-12-04T11:01:44.952Z",
+      "blockNumber": 9928512,
+      "status": 1
+    },
+    {
+      "kind": "Recovery: pause old executor",
+      "chain": "sepolia",
+      "hash": "0x4fc28ebbe6790e11d9a7051a645bd5e3f5f9c1b975338daecaa7108412fd9828",
+      "at": "2026-12-04T11:00:12.333Z",
+      "blockNumber": 12269096,
+      "status": 1
+    },
+    {
+      "kind": "Enable renewal rule",
+      "chain": "sepolia",
+      "hash": "0x3f76c89ed0f41c59f033cbf7eeeaf96acc26bbe60d055ae457e9e025e5eca24b",
+      "at": "2026-12-04T10:39:51.817Z",
+      "blockNumber": 12269007,
+      "status": 1
+    },
+    {
+      "kind": "Deposit renewal budget",
+      "chain": "sepolia",
+      "hash": "0x96fbca7cbc7febe5cd4ccfdf1806b8cf3bc8743c7542155109610bac1d3abef1",
+      "at": "2026-12-04T10:38:25.302Z",
+      "blockNumber": 12269000,
+      "status": 1
+    },
+    {
+      "kind": "Approve exact MockUSDC amount",
+      "chain": "sepolia",
+      "hash": "0xda897619aeca789d5d1265f6b6b6e4e4fb26d2aed0ce57a5eb20eb11552c4d87",
+      "at": "2026-12-04T10:38:01.043Z",
+      "blockNumber": 12268998,
+      "status": 1
+    },
+    {
+      "kind": "Bind testnet contracts",
+      "chain": "lasna",
+      "hash": "0x708f20d855c23250d7deaac3ccf3300ac7723541d8cd0182085131e6a251e122",
+      "at": "2026-12-04T10:22:09.319Z",
+      "blockNumber": 9926318,
+      "status": 1
+    },
+    {
+      "kind": "Deploy Sepolia renewal executor",
+      "chain": "sepolia",
+      "hash": "0x6978632651c5976bf9eee27c31c17f18ceccedbdacea9715186b5fc3d774de2d",
+      "at": "2026-12-04T10:19:01.546Z",
+      "blockNumber": 12268910,
+      "status": 1
+    },
+    {
+      "kind": "Deploy Lasna reactive contract",
+      "chain": "lasna",
+      "hash": "0x739380fd4be53b1e7934c94055efc85af3182c481c2ec25f81f42128799a0007",
+      "at": "2026-12-04T10:18:15.453Z",
+      "blockNumber": 9926104,
+      "status": 1
+    },
+    {
+      "kind": "Verified: real ENS expiry extended by one day",
+      "chain": "sepolia",
+      "hash": "0x4b4b6b29ef6c8b3d7b821856dd437f13a5965931b5c1df7c3fe9f22ac99afe5b",
+      "at": "2026-12-04T10:07:06.893Z",
+      "before": "1827914724",
+      "after": "1828001124"
+    },
+    {
+      "kind": "Manual live ENS renewal check",
+      "chain": "sepolia",
+      "hash": "0x4b4b6b29ef6c8b3d7b821856dd437f13a5965931b5c1df7c3fe9f22ac99afe5b",
+      "at": "2026-12-04T10:06:51.332Z",
+      "blockNumber": 12268856,
+      "status": 1
+    },
+    {
+      "kind": "Approve exact MockUSDC amount",
+      "chain": "sepolia",
+      "hash": "0x10288467e5be7c9be9b66b1e6d415f8d52c3501d11e1d865cde35f4852a46883",
+      "at": "2026-12-04T10:06:36.078Z",
+      "blockNumber": 12268855,
+      "status": 1
+    },
+    {
+      "kind": "Official ENS registration",
+      "chain": "sepolia",
+      "hash": "0x7bac80b182ad7ea899d65c147369ba0c11e2f36dcc0343aba27fb60e306110eb",
+      "at": "2026-12-04T10:05:19.377Z",
+      "blockNumber": 12268850,
+      "status": 1
+    },
+    {
+      "kind": "Approve exact MockUSDC amount",
+      "chain": "sepolia",
+      "hash": "0x65f0fc33e0771413bcbf4a96810289dc0ac0160d4e725af20cccb312d4db2771",
+      "at": "2026-12-04T10:04:45.710Z",
+      "blockNumber": 12268848,
+      "status": 1
+    },
+    {
+      "kind": "ENS registration commitment",
+      "chain": "sepolia",
+      "hash": "0xfe4e33a5d2a46854a876f0569ca5307df55886a141aee163394a7cb089c6df74",
+      "at": "2026-12-04T10:03:22.792Z",
+      "blockNumber": 12268841,
+      "status": 1
+    },
+    {
+      "key": "0xcf9904f244e9d4c2b1d5722827cb0a9b8916fd54436afa82bdbe74ba403c32aa:33",
+      "hash": "0xcf9904f244e9d4c2b1d5722827cb0a9b8916fd54436afa82bdbe74ba403c32aa",
+      "chain": "sepolia",
+      "blockNumber": 12276092,
+      "kind": "Deposited"
+    },
+    {
+      "key": "0xcccf74418fb78621bf89fb5505dfd63f0f06e9ae1b6a1854b4b9e8eda6f4cacd:19",
+      "hash": "0xcccf74418fb78621bf89fb5505dfd63f0f06e9ae1b6a1854b4b9e8eda6f4cacd",
+      "chain": "sepolia",
+      "blockNumber": 12276101,
+      "kind": "RuleUpdated"
+    },
+    {
+      "key": "0x05aa37596e37be7e3c403f869cbf2375824b41ba2b224590db8b32dfec756c82:613",
+      "hash": "0x05aa37596e37be7e3c403f869cbf2375824b41ba2b224590db8b32dfec756c82",
+      "chain": "sepolia",
+      "blockNumber": 12276119,
+      "kind": "RuleUpdated"
+    },
+    {
+      "key": "0x7a71c5e9c5f0893e61a032bfd3ede61349f8706613b9a9de27de7c9cef29322c:2",
+      "hash": "0x7a71c5e9c5f0893e61a032bfd3ede61349f8706613b9a9de27de7c9cef29322c",
+      "chain": "lasna",
+      "blockNumber": 10014731,
+      "kind": "RecipientBound"
+    }
+  ],
+  "verifiedRenewal": {
+    "hash": "0x4b4b6b29ef6c8b3d7b821856dd437f13a5965931b5c1df7c3fe9f22ac99afe5b",
+    "before": "1827914724",
+    "after": "1828001124",
+    "label": "jy26",
+    "owner": "0xc35cd4449579899dba8c37ac1082e4dddc50c2ba"
+  },
+  "automationBaseline": {
+    "owner": "0xc35Cd4449579899dBa8C37aC1082E4DDdc50C2Ba",
+    "expiry": "1828001124",
+    "tokenId": "29875424067903622114002516291914648851423757967706052747309404266069099544576"
+  },
+  "previousDeployments": [
+    {
+      "reactive": "0x2eaBd5D8d343e50e0D898b3083A2bDe9B36BFC61",
+      "executor": "0x971aB41362c62Da1D0951DE7191aB273EF4606ef",
+      "reactiveBlock": 9926104,
+      "executorBlock": 12268910,
+      "reason": "Cron LOG2 compatibility fix",
+      "recoveredAt": "2026-12-04T11:03:08.128Z"
+    }
+  ],
+  "origins": [
+    {
+      "reactiveTransaction": "0x9d3559588ee78816861128362ad6e9cd08e3da4d68276152bc03f9ae701c6d51",
+      "originChainId": "5318007",
+      "originContract": "0x0000000000000000000000000000000000fffFfF",
+      "topic0": "0xb49937fb8970e19fd46d48f7e3fb00d659deac0347f79cd7cb542f0fc1503c70",
+      "blockNumber": "10015100",
+      "transactionHash": "0xe38cc6133f3a8e78d6d091c7fc1e6f530181e735d1476ffb4853802cb196fb1a",
+      "logIndex": "2",
+      "receiptStatus": "0x1",
+      "actualLogMatched": true
+    }
+  ],
+  "collectedAt": "2026-12-05T13:10:11.651Z"
+}

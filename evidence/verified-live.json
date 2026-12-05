@@ -1,0 +1,42 @@
+{
+  "verifiedAt": "2026-12-05T13:22:18.802Z",
+  "status": "live-loop-verified",
+  "account": "0xc35cd4449579899dba8c37ac1082e4dddc50c2ba",
+  "label": "jy26",
+  "reactive": "0x132B424CE855660dFf9F7cE9e73632147b337B4C",
+  "executor": "0xEbc4584F94DBD5056c405a78Df9bA567572a583D",
+  "successful": [
+    {
+      "version": "1",
+      "originRuleTransaction": "0xcccf74418fb78621bf89fb5505dfd63f0f06e9ae1b6a1854b4b9e8eda6f4cacd",
+      "cronOriginTransaction": "0xe38cc6133f3a8e78d6d091c7fc1e6f530181e735d1476ffb4853802cb196fb1a",
+      "cronOriginBlock": "10015100",
+      "reactiveTransaction": "0x9d3559588ee78816861128362ad6e9cd08e3da4d68276152bc03f9ae701c6d51",
+      "reactiveSystemInput": "0xcebbda8d000000000000000000000000132b424ce855660dff9f7ce9e73632147b337b4c000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000005125770000000000000000000000000000000000000000000000000000000000ffffffb49937fb8970e19fd46d48f7e3fb00d659deac0347f79cd7cb542f0fc1503c70000000000000000000000000000000000000000000000000000000000098d17c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000180000000000000000000000000000000000000000000000000000000000098d17c000000000000000000000000000000000000000000000000000000000000000207e6b5379f966350a9bde4a67910e75e24e9e92c4ce93b3d48d53c1eb768f282e38cc6133f3a8e78d6d091c7fc1e6f530181e735d1476ffb4853802cb196fb1a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000",
+      "callbackTransaction": "0x05aa37596e37be7e3c403f869cbf2375824b41ba2b224590db8b32dfec756c82",
+      "oldExpiry": "1828001124",
+      "newExpiry": "1859537124",
+      "duration": "31536000",
+      "paidMockUSDC": "160.000009",
+      "callbackBlock": 12276119
+    }
+  ],
+  "renewalCount": "1",
+  "totalSpent": "160000009",
+  "currentExpiry": "1859537124",
+  "secondsSinceLatestRenewal": 768,
+  "duplicateSuccessfulRuleVersions": false,
+  "liveDuplicateReplayObserved": false,
+  "notes": [
+    "Full-loop hashes and ENS effects were checked against actual receipts.",
+    "Absence of a second payment during an observation window is not proof that a duplicate callback was delivered.",
+    "The SYSTEM trigger input and exact Cron origin receipt/log were independently decoded and verified. Unit tests separately cover replay rejection."
+  ],
+  "followUpObservation": {
+    "seconds": 720,
+    "samples": 29,
+    "additionalSuccessfulRenewals": 0,
+    "additionalMockUSDCPayments": 0,
+    "deliveredDuplicateCallbackObserved": false
+  }
+}

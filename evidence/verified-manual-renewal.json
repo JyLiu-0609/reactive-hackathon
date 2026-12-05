@@ -1,0 +1,82 @@
+{
+  "verifiedAt": "2026-12-04T10:12:38.149Z",
+  "status": "registration-and-manual-renewal-verified",
+  "label": "jy26",
+  "owner": "0xc35Cd4449579899dBa8C37aC1082E4DDdc50C2Ba",
+  "expiryBefore": "1827914724",
+  "expiryAfter": "1828001124",
+  "currentExpiry": "1828001124",
+  "expiryBeforeUTC": "2027-12-04T10:05:24.000Z",
+  "expiryAfterUTC": "2027-12-05T10:05:24.000Z",
+  "paidMockUSDC": "0.438357",
+  "confirmedWalletTransactions": 5,
+  "latestNonce": 6,
+  "pendingNonce": 6,
+  "transactions": [
+    {
+      "hash": "0x4b4b6b29ef6c8b3d7b821856dd437f13a5965931b5c1df7c3fe9f22ac99afe5b",
+      "blockNumber": 12268856,
+      "nonce": 5,
+      "to": "0xf633e7FC17e2bbE0D0965D18ec1821dcB754a3d3",
+      "method": "renew((string,uint64,bytes32),address)",
+      "status": 1,
+      "ensEvents": [
+        {
+          "name": "NameRenewed",
+          "label": "jy26",
+          "duration": "86400",
+          "newExpiry": "1828001124",
+          "amount": "438357"
+        }
+      ]
+    },
+    {
+      "hash": "0x10288467e5be7c9be9b66b1e6d415f8d52c3501d11e1d865cde35f4852a46883",
+      "blockNumber": 12268855,
+      "nonce": 4,
+      "to": "0x240b0316Df57887DBBE58b586508b19e633a14aa",
+      "method": "approve(address,uint256)",
+      "status": 1,
+      "ensEvents": []
+    },
+    {
+      "hash": "0x7bac80b182ad7ea899d65c147369ba0c11e2f36dcc0343aba27fb60e306110eb",
+      "blockNumber": 12268850,
+      "nonce": 3,
+      "to": "0xf633e7FC17e2bbE0D0965D18ec1821dcB754a3d3",
+      "method": "register(string,address,bytes32,address,address,uint64,address,bytes32)",
+      "status": 1,
+      "ensEvents": [
+        {
+          "name": "NameRegistered",
+          "label": "jy26",
+          "duration": "31536000",
+          "owner": "0xc35Cd4449579899dBa8C37aC1082E4DDdc50C2Ba"
+        }
+      ]
+    },
+    {
+      "hash": "0x65f0fc33e0771413bcbf4a96810289dc0ac0160d4e725af20cccb312d4db2771",
+      "blockNumber": 12268848,
+      "nonce": 2,
+      "to": "0x240b0316Df57887DBBE58b586508b19e633a14aa",
+      "method": "approve(address,uint256)",
+      "status": 1,
+      "ensEvents": []
+    },
+    {
+      "hash": "0xfe4e33a5d2a46854a876f0569ca5307df55886a141aee163394a7cb089c6df74",
+      "blockNumber": 12268841,
+      "nonce": 1,
+      "to": "0xf633e7FC17e2bbE0D0965D18ec1821dcB754a3d3",
+      "method": "commit(bytes32)",
+      "status": 1,
+      "ensEvents": [
+        {
+          "name": "CommitmentMade"
+        }
+      ]
+    }
+  ],
+  "automaticDeploymentStatus": "not yet deployed"
+}

@@ -1,0 +1,21 @@
+{
+  "snapshot": "07e55a056f5b6a9c90119f501bdd05714e67dddd",
+  "checkedOn": "2026-12-04",
+  "label": "jy26",
+  "wallet": "0xc35Cd4449579899dBa8C37aC1082E4DDdc50C2Ba",
+  "sepolia": {
+    "chainId": 11155111,
+    "rpc": "https://ethereum-sepolia-rpc.publicnode.com",
+    "explorer": "https://sepolia.etherscan.io",
+    "registrar": "0xf633e7fc17e2bbe0d0965d18ec1821dcb754a3d3",
+    "registry": "0xd4ebcbbdf463c9c45784603db0ddd499bc44a8b4",
+    "token": "0x240b0316df57887dbbe58b586508b19e633a14aa",
+    "callbackProxy": "0xAa14d9Cd0f788Ca23d11805986C1d8bd035D23b4"
+  },
+  "lasna": {
+    "chainId": 5318007,
+    "rpc": "https://lasna-rpc.rnk.dev/",
+    "explorer": "https://lasna.reactscan.net",
+    "system": "0x8888888888888888888888888888888888888888"
+  }
+}

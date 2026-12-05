@@ -1,0 +1,34 @@
+{
+  "observedAt": "2026-12-04T08:53:31.651Z",
+  "snapshot": "07e55a056f5b6a9c90119f501bdd05714e67dddd",
+  "blockNumber": 12268539,
+  "blockHash": "0xa9132b06aafaff4965e531bbcd81b39b74998f96c7c2290395abd20a43c9d5b9",
+  "blockTimestamp": 1796374392,
+  "label": "jy26",
+  "owner": "0x0000000000000000000000000000000000000000",
+  "expiry": "0",
+  "tokenId": "29875424067903622114002516291914648851423757967706052747309404266069099544576",
+  "available": true,
+  "registry": "0xD4eBcbBdF463C9c45784603Db0dDD499BC44A8B4",
+  "oracle": "0x8196665D4ca7488B6474a9EC8E7d2719FB42263A",
+  "tokenSupported": true,
+  "decimals": 6,
+  "wallet": "0xc35Cd4449579899dBa8C37aC1082E4DDdc50C2Ba",
+  "balances": {
+    "sepoliaETH": "0.029962792499578315",
+    "lasnaREACT": "2.1",
+    "mockUSDC": "1000.0"
+  },
+  "commitmentAge": {
+    "minimum": "60",
+    "maximum": "86400"
+  },
+  "codeHashes": {
+    "registrar": "0xb025a7edb8e81862c2d28857211a7a91c1fb2b17c5bcf28b983987067f083c2a",
+    "registry": "0xddb7698fc2857f7a9e726491025fead241791f113a19714149db8cbf87688e98",
+    "token": "0xa9a4749f886f5035336f6e16dce5ca6f339ae73f76e94ad4b8f46a447dc335f3",
+    "callbackProxy": "0xe9180319ff981b2d5933544a0ae074e451a6e82a7e1da45c1452539e15338f52"
+  },
+  "liveTransactions": [],
+  "registerOneYearMockUSDC": "160.000009"
+}

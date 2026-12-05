@@ -1,0 +1,50 @@
+{
+  "status": "live-loop-verified",
+  "sepoliaChainId": 11155111,
+  "lasnaChainId": 5318007,
+  "reactive": "0x132B424CE855660dFf9F7cE9e73632147b337B4C",
+  "executor": "0xEbc4584F94DBD5056c405a78Df9bA567572a583D",
+  "registrationTransaction": "0x7bac80b182ad7ea899d65c147369ba0c11e2f36dcc0343aba27fb60e306110eb",
+  "manualRenewalTransaction": "0x4b4b6b29ef6c8b3d7b821856dd437f13a5965931b5c1df7c3fe9f22ac99afe5b",
+  "originRuleTransaction": "0xcccf74418fb78621bf89fb5505dfd63f0f06e9ae1b6a1854b4b9e8eda6f4cacd",
+  "cronOriginTransaction": "0xe38cc6133f3a8e78d6d091c7fc1e6f530181e735d1476ffb4853802cb196fb1a",
+  "reactiveTransaction": "0x9d3559588ee78816861128362ad6e9cd08e3da4d68276152bc03f9ae701c6d51",
+  "callbackTransaction": "0x05aa37596e37be7e3c403f869cbf2375824b41ba2b224590db8b32dfec756c82",
+  "expiryBefore": "1828001124",
+  "expiryAfter": "1859537124",
+  "duplicateCheck": "720-second post-success observation: 1 renewal and 160.000009 MockUSDC spent throughout; no additional payment. A delivered duplicate callback is not claimed.",
+  "note": "Live receipts, SYSTEM origin log and historical official ENS registry state independently verified. Video and final competition submission remain pending.",
+  "reactiveDeploymentTransaction": "0xef4175dd1b30a03f71b1a52ffcccce19150444f0bc903eb872c6357cf1fc4a0d",
+  "executorDeploymentTransaction": "0x5ba31a3a72260e7e1de0d9485ea76b9757176af7938d015f7aa13b74e7c07688",
+  "bindTransaction": "0x7a71c5e9c5f0893e61a032bfd3ede61349f8706613b9a9de27de7c9cef29322c",
+  "budgetDepositTransaction": "0xcf9904f244e9d4c2b1d5722827cb0a9b8916fd54436afa82bdbe74ba403c32aa",
+  "budgetMockUSDC": "250.0",
+  "rule": {
+    "renewBefore": "2592000",
+    "duration": "31536000",
+    "maxPrice": "200000000",
+    "demoAt": "0",
+    "note": "One-shot early demo consumed; current normal check follows actual expiry."
+  },
+  "knownIssue": "Initial Cron topic-count issue corrected and old deployment retired; current addresses use verified LOG2 Cron format.",
+  "paidMockUSDC": "160.000009",
+  "renewalCount": "1",
+  "budgetRemainingMockUSDC": "89.999991",
+  "previousDeployments": [
+    {
+      "reactive": "0x2eaBd5D8d343e50e0D898b3083A2bDe9B36BFC61",
+      "executor": "0x971aB41362c62Da1D0951DE7191aB273EF4606ef",
+      "reactiveBlock": 9926104,
+      "executorBlock": 12268910,
+      "reason": "Cron LOG2 compatibility fix",
+      "recoveredAt": "2026-12-04T11:03:08.128Z"
+    }
+  ],
+  "followUpObservation": {
+    "seconds": 720,
+    "samples": 29,
+    "additionalSuccessfulRenewals": 0,
+    "additionalMockUSDCPayments": 0,
+    "deliveredDuplicateCallbackObserved": false
+  }
+}

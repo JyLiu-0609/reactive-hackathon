@@ -1,0 +1,56 @@
+Compiling 2 files with Solc 0.8.29
+Solc 0.8.29 finished in 2.55s
+Compiler run successful!
+
+Ran 1 test for test/ENSFork.t.sol:ENSForkTest
+[SKIP] testOfficialENSv2RegistrationAndExecutorRenewalOnFork() (gas: 0)
+Suite result: ok. 0 passed; 0 failed; 1 skipped; finished in 9.25ms (2.69ms CPU time)
+
+Ran 12 tests for test/Renewal.t.sol:ReactiveTest
+[PASS] testCapturedLiveCronLogRequestsCallback() (gas: 355418)
+[PASS] testCronRequestsTypedCallbackWithIdentityPlaceholder() (gas: 597960)
+[PASS] testDistantExpiryUsesSlowCronAndSwitchesForDemo() (gas: 209337)
+[PASS] testMismatchedSourceIgnored() (gas: 48889)
+[PASS] testNonIndexedCronShapeIsIgnored() (gas: 166324)
+[PASS] testOldAndDuplicateRuleCannotReactivate() (gas: 205304)
+[PASS] testOwnerCanRecoverNativeExecutionFunding() (gas: 1058482)
+[PASS] testOwnerStopCron() (gas: 204309)
+[PASS] testPauseUnsubscribesCron() (gas: 236130)
+[PASS] testRecipientCanOnlyBeBoundOnce() (gas: 32422)
+[PASS] testSystemOnlyRejectsForgedLog() (gas: 32585)
+[PASS] testUnauthorizedStopRejected() (gas: 30069)
+Suite result: ok. 12 passed; 0 failed; 0 skipped; finished in 11.18ms (4.85ms CPU time)
+
+Ran 2 tests for test/Counter.t.sol:CounterTest
+[PASS] testFuzz_SetNumber(uint256) (runs: 256, μ: 51386, ~: 51745)
+[PASS] test_Increment() (gas: 51497)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 18.02ms (8.00ms CPU time)
+
+Ran 23 tests for test/Renewal.t.sol:RenewalTest
+[PASS] testExpiredCallback() (gas: 62633)
+[PASS] testExternalRenewalMovesDueDate() (gas: 177942)
+[PASS] testForgedDirectCallback() (gas: 40728)
+[PASS] testFreshVersionStillCannotRenewBeforeWindow() (gas: 276675)
+[PASS] testFutureCallback() (gas: 62692)
+[PASS] testFuzzNeverExceedsPriceLimit(uint96) (runs: 256, μ: 174150, ~: 121929)
+[PASS] testInsufficientBudget() (gas: 161975)
+[PASS] testInvalidRulesRejected() (gas: 91469)
+[PASS] testNormalDueWindowRenews() (gas: 260624)
+[PASS] testNotRenewable() (gas: 103072)
+[PASS] testOnlyOwnerControlsFundsAndRules() (gas: 122188)
+[PASS] testOwnershipChange() (gas: 108244)
+[PASS] testPauseResumeInvalidatesQueuedCallback() (gas: 141856)
+[PASS] testPausedNeverSpends() (gas: 100294)
+[PASS] testQuoteOverLimit() (gas: 120878)
+[PASS] testRegistrarRevertRollsBackAllowance() (gas: 164189)
+[PASS] testRenewalChangesExpiryAndPaysExactlyOnce() (gas: 310619)
+[PASS] testTokenIdChangesAreResolvedAtExecution() (gas: 238732)
+[PASS] testUnnormalizedLabelRejected() (gas: 244029)
+[PASS] testWithdrawWorksPausedAfterOwnershipChange() (gas: 150097)
+[PASS] testWrongChainRejected() (gas: 242945)
+[PASS] testWrongENSResultRollsBackFundsAndExpiry() (gas: 218598)
+[PASS] testWrongInjectedReactiveAddress() (gas: 39570)
+Suite result: ok. 23 passed; 0 failed; 0 skipped; finished in 19.67ms (11.37ms CPU time)
+
+Ran 4 test suites in 21.18ms (58.13ms CPU time): 37 tests passed, 0 failed, 1 skipped (38 total tests)
+2026-12-04T10:49:55.544065Z  WARN evm::traces: failed to flush signature cache err=failed to create file "/Users/jiayiswork/.foundry/cache/signatures": Operation not permitted (os error 1)

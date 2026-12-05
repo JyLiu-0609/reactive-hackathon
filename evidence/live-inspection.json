@@ -1,0 +1,137 @@
+{
+  "observedAt": "2026-12-05T13:23:23.661Z",
+  "deployments": [
+    {
+      "chain": "lasna",
+      "address": "0x132B424CE855660dFf9F7cE9e73632147b337B4C",
+      "hash": "0xef4175dd1b30a03f71b1a52ffcccce19150444f0bc903eb872c6357cf1fc4a0d",
+      "blockNumber": 9928837,
+      "creationBytecodeMatches": true,
+      "initialNativeFunding": "0.5"
+    },
+    {
+      "chain": "sepolia",
+      "address": "0xEbc4584F94DBD5056c405a78Df9bA567572a583D",
+      "hash": "0x5ba31a3a72260e7e1de0d9485ea76b9757176af7938d015f7aa13b74e7c07688",
+      "blockNumber": 12276086,
+      "creationBytecodeMatches": true,
+      "initialNativeFunding": "0.003"
+    }
+  ],
+  "executorAddress": "0xEbc4584F94DBD5056c405a78Df9bA567572a583D",
+  "reactiveAddress": "0x132B424CE855660dFf9F7cE9e73632147b337B4C",
+  "nameOwner": "0xc35Cd4449579899dBa8C37aC1082E4DDdc50C2Ba",
+  "executor": {
+    "owner": "0xc35Cd4449579899dBa8C37aC1082E4DDdc50C2Ba",
+    "label": "jy26",
+    "version": "2",
+    "paused": false,
+    "renewBefore": "2592000",
+    "duration": "31536000",
+    "demoAt": "0",
+    "maxPrice": "200000000",
+    "totalSpent": "160000009",
+    "renewalCount": "1",
+    "currentExpiry": "1859537124",
+    "nextCheckAt": "1856945124",
+    "_CALLBACK_SENDER": "0x132B424CE855660dFf9F7cE9e73632147b337B4C",
+    "_SERVICE_PROVIDER": "0xAa14d9Cd0f788Ca23d11805986C1d8bd035D23b4"
+  },
+  "reactive": {
+    "owner": "0xc35Cd4449579899dBa8C37aC1082E4DDdc50C2Ba",
+    "executor": "0xEbc4584F94DBD5056c405a78Df9bA567572a583D",
+    "version": "2",
+    "notBefore": "1856945124",
+    "lastRequestAt": "0",
+    "enabled": true,
+    "cronSubscribed": true,
+    "cronTopic": "95022593868242353435420317647431028613968343747487928401607417878770010782294",
+    "requestCount": "1"
+  },
+  "funds": {
+    "budgetMockUSDC": "89.999991",
+    "callbackETH": "0.002999182061396473",
+    "lasnaREACT": "0.4280557",
+    "callbackDebtWei": "0",
+    "lasnaDebtWei": "0",
+    "registrarAllowance": "0"
+  },
+  "blocks": {
+    "sepolia": {
+      "number": 12276177,
+      "timestamp": 1796476992
+    },
+    "lasna": {
+      "number": 10015881,
+      "timestamp": 1796476993
+    }
+  },
+  "executorEvents": [
+    {
+      "hash": "0xcf9904f244e9d4c2b1d5722827cb0a9b8916fd54436afa82bdbe74ba403c32aa",
+      "blockNumber": 12276092,
+      "index": 33,
+      "event": "Deposited",
+      "args": {
+        "amount": "250000000"
+      }
+    },
+    {
+      "hash": "0xcccf74418fb78621bf89fb5505dfd63f0f06e9ae1b6a1854b4b9e8eda6f4cacd",
+      "blockNumber": 12276101,
+      "index": 19,
+      "event": "RuleUpdated",
+      "args": {
+        "version": "1",
+        "notBefore": "1796476044",
+        "active": true
+      }
+    },
+    {
+      "hash": "0x05aa37596e37be7e3c403f869cbf2375824b41ba2b224590db8b32dfec756c82",
+      "blockNumber": 12276119,
+      "index": 612,
+      "event": "Execution",
+      "args": {
+        "version": "1",
+        "outcome": "0",
+        "oldExpiry": "1828001124",
+        "newExpiry": "1859537124",
+        "paid": "160000009"
+      }
+    },
+    {
+      "hash": "0x05aa37596e37be7e3c403f869cbf2375824b41ba2b224590db8b32dfec756c82",
+      "blockNumber": 12276119,
+      "index": 613,
+      "event": "RuleUpdated",
+      "args": {
+        "version": "2",
+        "notBefore": "1856945124",
+        "active": true
+      }
+    }
+  ],
+  "reactiveEvents": [
+    {
+      "hash": "0x7a71c5e9c5f0893e61a032bfd3ede61349f8706613b9a9de27de7c9cef29322c",
+      "blockNumber": 10014731,
+      "index": 2,
+      "event": "RecipientBound",
+      "args": {
+        "executor": "0xEbc4584F94DBD5056c405a78Df9bA567572a583D"
+      }
+    },
+    {
+      "hash": "0x9d3559588ee78816861128362ad6e9cd08e3da4d68276152bc03f9ae701c6d51",
+      "blockNumber": 10015101,
+      "index": 2,
+      "event": "CallbackRequested",
+      "args": {
+        "version": "1",
+        "requestedAt": "1796476149",
+        "requestNumber": "1"
+      }
+    }
+  ]
+}

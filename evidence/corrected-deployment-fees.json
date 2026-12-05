@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-12-04T11:18:21.186Z",
+  "newReactive": "0x132B424CE855660dFf9F7cE9e73632147b337B4C",
+  "verifiedCronLogTopics": "2",
+  "estimatedGas": "11049609",
+  "gasLimitWith15PercentBuffer": "12707051",
+  "maxPriorityFeePerGas": "1000000",
+  "maxFeePerGas": "1026602",
+  "maximumDeploymentFeeETH": "0.000013045083970702",
+  "callbackFundingETH": "0.003",
+  "maximumTotalETH": "0.003013045083970702",
+  "walletBalanceETH": "0.009480959609477606",
+  "sufficient": true,
+  "pendingNonce": 14,
+  "latestNonce": 14
+}
